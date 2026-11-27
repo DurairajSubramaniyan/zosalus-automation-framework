@@ -5,6 +5,7 @@ require('dotenv').config();
 
 const DB_DIR = path.resolve(__dirname, '..', 'database');
 const DB_PATH = path.join(DB_DIR, 'zosalus-test.db');
+const SEED_PATH = path.join(DB_DIR, 'ci-seed-users.json');
 
 /**
  * Supported standard test keys for reusable patient accounts across features
@@ -159,6 +160,14 @@ class TestUserManager {
       `);
     }
 
+    // Bootstrap from git-tracked CI seed snapshot when starting on a fresh environment (e.g. GitHub Actions)
+    const countRow = this.db
+      .prepare('SELECT COUNT(*) AS cnt FROM test_users')
+      .get();
+    if ((!countRow || countRow.cnt === 0) && fs.existsSync(SEED_PATH)) {
+      this._importCiSeedSnapshot();
+    }
+
     // Backfill pet_count and has_pet so both reflect the exact number of pets listed in pet_name
     const allRows = this.db.prepare('SELECT * FROM test_users').all();
     for (const r of allRows) {
@@ -177,6 +186,91 @@ class TestUserManager {
         }
       }
     }
+  }
+
+  /**
+   * Import non-sensitive synthetic user seed metadata into an empty SQLite DB
+   * so CI runners never collide on existing email sequences.
+   */
+  _importCiSeedSnapshot() {
+    try {
+      const seed = JSON.parse(fs.readFileSync(SEED_PATH, 'utf8'));
+      const users = Array.isArray(seed?.users) ? seed.users : [];
+      const sequences = Array.isArray(seed?.emailSequence)
+        ? seed.emailSequence
+        : [];
+
+      const insertStmt = this.db.prepare(`
+        INSERT OR IGNORE INTO test_users (
+          test_key, first_name, last_name, email, patient_id, role,
+          account_status, has_pet, pet_count, pet_name, pet_species,
+          pet_id, subscription_tier, created_date, last_updated_date
+        ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+      `);
+
+      const seedTx = this.db.transaction(() => {
+        for (const u of users) {
+          if (!u.email) continue;
+          const petCount = Number(u.petCount ?? u.hasPet ?? 0);
+          insertStmt.run(
+            u.testKey || 'login-patient',
+            u.firstName || 'Eleanor',
+            u.lastName || 'Vance',
+            u.email.trim().toLowerCase(),
+            u.patientId || null,
+            u.role || 'patient',
+            u.accountStatus || 'ACTIVE',
+            petCount,
+            petCount,
+            u.petName || null,
+            u.petSpecies || null,
+            u.petId || null,
+            u.subscriptionTier || 'free',
+            u.createdDate || new Date().toISOString(),
+            u.lastUpdatedDate || new Date().toISOString()
+          );
+        }
+
+        for (const seq of sequences) {
+          if (seq && (seq.id === 1 || seq.id === 2)) {
+            this.db
+              .prepare(
+                'UPDATE email_sequence SET current_seq = MAX(current_seq, ?) WHERE id = ?'
+              )
+              .run(Number(seq.current_seq || 0), seq.id);
+          }
+        }
+      });
+
+      seedTx();
+      this._log('Imported CI seed snapshot into fresh SQLite DB', {
+        usersImported: users.length,
+      });
+    } catch (err) {
+      console.warn(
+        `[TestUserManager] Failed to import CI seed snapshot: ${err.message}`
+      );
+    }
+  }
+
+  /**
+   * Export current test_users and email_sequence counters to database/ci-seed-users.json
+   * (contains zero passwords or secrets) for deterministic CI runs.
+   */
+  exportCiSeedSnapshot() {
+    if (!fs.existsSync(DB_DIR)) {
+      fs.mkdirSync(DB_DIR, { recursive: true });
+    }
+    const emailSequence = this.db
+      .prepare('SELECT id, current_seq FROM email_sequence ORDER BY id ASC')
+      .all();
+    const users = this.getAllPatients();
+    fs.writeFileSync(
+      SEED_PATH,
+      JSON.stringify({ emailSequence, users }, null, 2),
+      'utf8'
+    );
+    return SEED_PATH;
   }
 
   /**

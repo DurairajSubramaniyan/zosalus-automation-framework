@@ -6,7 +6,8 @@ node_modules/
 .env
 .env.*
 !.env.example
-database/
+database/*
+!database/ci-seed-users.json
 *.db
 *.db-journal
 *.db-shm

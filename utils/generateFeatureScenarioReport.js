@@ -33,7 +33,8 @@ function parseAllRegressionFeatures() {
         for (const spec of suite.specs || []) {
           const title = spec.title || '';
           const testObj = (spec.tests || [])[0];
-          const resultObj = (testObj?.results || [])[0];
+          const resultsArr = testObj?.results || [];
+          const resultObj = resultsArr[resultsArr.length - 1] || resultsArr[0];
           const status =
             resultObj?.status === 'passed' || spec.ok
               ? 'PASSED'
@@ -176,17 +177,22 @@ function updateRunHistory(features) {
   }
 
   const now = new Date();
-  const yyyy = now.getFullYear();
-  const mm = String(now.getMonth() + 1).padStart(2, '0');
-  const dd = String(now.getDate()).padStart(2, '0');
-  const dateKey = `${yyyy}-${mm}-${dd}`;
+  const istParts = new Intl.DateTimeFormat('en-CA', {
+    timeZone: 'Asia/Kolkata',
+    year: 'numeric',
+    month: '2-digit',
+    day: '2-digit',
+  }).format(now);
+  const dateKey = istParts;
   const dateLabel = now.toLocaleDateString('en-US', {
+    timeZone: 'Asia/Kolkata',
     weekday: 'short',
     month: 'short',
     day: '2-digit',
     year: 'numeric',
   });
   const completedTime = now.toLocaleTimeString('en-US', {
+    timeZone: 'Asia/Kolkata',
     hour: '2-digit',
     minute: '2-digit',
     second: '2-digit',
@@ -202,11 +208,17 @@ function updateRunHistory(features) {
       ? ((totalPassed / totalScenarios) * 100).toFixed(1)
       : '100.0';
 
-  const triggerSource = process.env.BUILD_NUMBER
-    ? `Jenkins Build #${process.env.BUILD_NUMBER} (7:00 AM Pipeline)`
-    : process.env.CI
-      ? 'CI Pipeline Run'
-      : 'Zosalus Regression Pipeline';
+  const triggerSource = process.env.GITHUB_ACTIONS
+    ? `GitHub Actions #${process.env.GITHUB_RUN_NUMBER || '1'} (${
+        process.env.GITHUB_EVENT_NAME === 'schedule'
+          ? '7:00 AM IST Pipeline'
+          : 'Manual Workflow Run'
+      })`
+    : process.env.BUILD_NUMBER
+      ? `Jenkins Build #${process.env.BUILD_NUMBER} (7:00 AM Pipeline)`
+      : process.env.CI
+        ? 'CI Pipeline Run'
+        : 'Zosalus Regression Pipeline';
 
   const currentRun = {
     runId: `run-${now.getTime()}`,
@@ -244,6 +256,7 @@ function generateFeatureScenarioReport() {
 
   const features = parseAllRegressionFeatures();
   const runHistory = updateRunHistory(features);
+  testUserManager.exportCiSeedSnapshot();
   const dbUsers = testUserManager.getAllPatients();
   const latestRun = runHistory[0];
 

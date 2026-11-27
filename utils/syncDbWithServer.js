@@ -150,6 +150,7 @@ async function syncAllUsersWithServer() {
 
   // Checkpoint WAL so DB Browser for SQLite immediately sees all updated rows
   testUserManager.db.pragma('wal_checkpoint(TRUNCATE)');
+  testUserManager.exportCiSeedSnapshot();
 
   console.log('\n✅ SQLite database synced with live server! Current state:');
   console.table(testUserManager.getAllPatients());
