@@ -60,7 +60,7 @@ jobs:
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: '20'
+          node-version: '22'
           cache: 'npm'
 
       - name: Install dependencies
@@ -72,7 +72,7 @@ jobs:
       - name: Bootstrap & Sync SQLite Test Users with Live Server
         run: |
           npm run db:sync || true
-          npm run db:inspect || true
+          npm run db:inspect
 
       - name: Generate BDD Test Specs
         run: npx bddgen
