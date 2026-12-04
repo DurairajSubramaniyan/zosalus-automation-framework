@@ -6,7 +6,7 @@
     },
     {
       "id": 2,
-      "current_seq": 102
+      "current_seq": 133
     }
   ],
   "users": [
@@ -26,7 +26,7 @@
       "petId": "e293a80a-e14d-4afc-9ddf-a096b454ca58",
       "subscriptionTier": "free",
       "createdDate": "2026-11-13T16:20:32.481Z",
-      "lastUpdatedDate": "2026-12-02T22:58:47.214Z"
+      "lastUpdatedDate": "2026-12-04T02:14:14.507Z"
     },
     {
       "id": 2,
@@ -44,7 +44,7 @@
       "petId": null,
       "subscriptionTier": "free",
       "createdDate": "2026-11-13T16:40:36.760Z",
-      "lastUpdatedDate": "2026-12-02T22:58:49.606Z"
+      "lastUpdatedDate": "2026-12-04T02:14:16.762Z"
     },
     {
       "id": 3,
@@ -62,7 +62,7 @@
       "petId": "2a5a2ee5-76fb-4f2d-9161-d234db115167",
       "subscriptionTier": "free",
       "createdDate": "2026-11-25T08:09:51.088Z",
-      "lastUpdatedDate": "2026-12-02T22:58:51.997Z"
+      "lastUpdatedDate": "2026-12-04T02:14:19.050Z"
     },
     {
       "id": 4,
@@ -80,7 +80,7 @@
       "petId": "78c84cde-7e88-4f6b-8871-acfb8cc86340",
       "subscriptionTier": "free",
       "createdDate": "2026-11-25T08:10:03.840Z",
-      "lastUpdatedDate": "2026-12-02T22:58:54.245Z"
+      "lastUpdatedDate": "2026-12-04T02:14:21.344Z"
     },
     {
       "id": 5,
@@ -98,7 +98,7 @@
       "petId": null,
       "subscriptionTier": "free",
       "createdDate": "2026-11-25T08:10:15.940Z",
-      "lastUpdatedDate": "2026-12-02T22:58:56.532Z"
+      "lastUpdatedDate": "2026-12-04T02:14:23.659Z"
     },
     {
       "id": 6,
@@ -116,7 +116,7 @@
       "petId": null,
       "subscriptionTier": "free",
       "createdDate": "2026-11-25T08:10:28.850Z",
-      "lastUpdatedDate": "2026-12-02T22:58:58.789Z"
+      "lastUpdatedDate": "2026-12-04T02:14:25.843Z"
     },
     {
       "id": 7,
@@ -134,7 +134,7 @@
       "petId": "6a0d6cdf-355e-4a31-b954-262686e87caa",
       "subscriptionTier": "free",
       "createdDate": "2026-11-25T08:10:41.040Z",
-      "lastUpdatedDate": "2026-12-02T22:59:01.189Z"
+      "lastUpdatedDate": "2026-12-04T02:14:28.041Z"
     },
     {
       "id": 8,
@@ -145,14 +145,14 @@
       "patientId": "PAT-DEV-016868",
       "role": "patient",
       "accountStatus": "ACTIVE",
-      "hasPet": 12,
-      "petCount": 12,
-      "petName": "Bruno, Cleo, Hazel, Kiwi, Cooper, Luna30, Hazel62, Zazu90, Mocha36, Ziggy85, pet11, pet 12",
-      "petSpecies": "Dog, Cat, Rabbit, Small Bird (budgie/cockatiel/finch/canary), Dog, Cat, Rabbit, Parrot (large), Guinea Pig, Ferret, Bearded Dragon, Chicken",
-      "petId": "51d98e01-7dfa-4c1d-bc00-1d57d6778b98, a736e139-2349-41c8-b080-61e608997073, b33bb029-3038-4805-9e2c-6e4fc252bdba, 708fca51-1c7e-48ff-8023-54793c8a5414, a8a84963-9fdc-482d-899a-20463c06cd3a, e2fbe491-eddf-4bc6-aaa4-0de543d3c506, f009626a-d9cd-45df-9736-6231e6196b37, d5641ea2-4f79-4e0b-96b6-f4765e78e539, bc9a50c6-8db4-41a7-a206-1f498cb437d2, 9924f9f3-2942-4612-9e95-5963a608c5d9, e75aa333-fef2-4199-8b78-f8707203082b, 918246fa-b0e8-44d2-979e-1e7daf1bd55e",
+      "hasPet": 24,
+      "petCount": 24,
+      "petName": "Bruno, Cleo, Hazel, Kiwi, Cooper, Luna30, Hazel62, Zazu90, Mocha36, Ziggy85, pet11, pet 12, Atlas67, jasper70, Cleo55, Cooper92, Willow11, jasper36, Luna92, Willow25, Jasper60, Koda24, Willow76, Ollie70",
+      "petSpecies": "Dog, Cat, Rabbit, Small Bird (budgie/cockatiel/finch/canary), Dog, Cat, Rabbit, Parrot (large), Guinea Pig, Ferret, Bearded Dragon, Chicken, Dog, Dog, Cat, Dog, Cat, Dog, Cat, Cat, Cat, Dog, Cat, Dog",
+      "petId": "51d98e01-7dfa-4c1d-bc00-1d57d6778b98, a736e139-2349-41c8-b080-61e608997073, b33bb029-3038-4805-9e2c-6e4fc252bdba, 708fca51-1c7e-48ff-8023-54793c8a5414, a8a84963-9fdc-482d-899a-20463c06cd3a, e2fbe491-eddf-4bc6-aaa4-0de543d3c506, f009626a-d9cd-45df-9736-6231e6196b37, d5641ea2-4f79-4e0b-96b6-f4765e78e539, bc9a50c6-8db4-41a7-a206-1f498cb437d2, 9924f9f3-2942-4612-9e95-5963a608c5d9, e75aa333-fef2-4199-8b78-f8707203082b, 918246fa-b0e8-44d2-979e-1e7daf1bd55e, 50b41d4b-cab4-4793-9a67-e6d4ee0fd4fe, 6e9e7543-5465-4f39-bf2f-1c9a8415cbf3, 947e4fab-77ef-440a-bb6b-a013fd8890ef, bb832586-a8c7-4def-b953-1dd3173848ae, 49f7b108-d1cf-4cde-8542-fe48038622ae, fb8f53e3-c271-407f-9f04-57c51a677d87, 4f4dbe64-a545-4d84-a105-b9ca8ac94e2e, 4b439d12-8c77-4055-be68-c1f0e9c29652, 794cc2a2-814d-4279-bcf6-0b2a9d4b491d, a40ea89a-4e41-49c4-878a-9ec20f13260f, ee4ab975-1e90-4cb8-a2db-849d7327b17b, 9e353068-3edd-48de-a906-94f48ea9a000",
       "subscriptionTier": "companion",
       "createdDate": "2026-11-25T08:40:07.163Z",
-      "lastUpdatedDate": "2026-12-02T22:59:04.193Z"
+      "lastUpdatedDate": "2026-12-04T02:14:31.366Z"
     },
     {
       "id": 9,
@@ -170,7 +170,7 @@
       "petId": "23edfdac-a0c9-4add-8f1b-32c0e3f18b30, 077a1e55-0cdd-4292-8f6a-f7f44ca5a521",
       "subscriptionTier": "companion",
       "createdDate": "2026-11-25T08:40:19.976Z",
-      "lastUpdatedDate": "2026-12-02T22:59:06.510Z"
+      "lastUpdatedDate": "2026-12-04T02:14:33.661Z"
     },
     {
       "id": 10,
@@ -188,7 +188,7 @@
       "petId": "83dca6fe-21c3-459d-8a77-a0184281be7d, 5e60649e-2c35-40eb-b28c-7f09844abcf5",
       "subscriptionTier": "companion",
       "createdDate": "2026-11-25T08:40:32.185Z",
-      "lastUpdatedDate": "2026-12-02T22:59:09.094Z"
+      "lastUpdatedDate": "2026-12-04T02:14:35.947Z"
     },
     {
       "id": 11,
@@ -206,7 +206,7 @@
       "petId": "5a642a20-a3f0-47a9-b71d-66d81013cc22, 37c98cd9-4b38-4b58-87ed-e24c79d0cb37, cc3c4f35-9fa7-4bac-a10d-05b4546fab6d, b23c6e01-5ff7-48e1-859a-dfef471f882d, 7c4b8871-d366-4c29-a8d2-97c9553c98c5, 7e1605f6-8af7-421c-b274-235a9b7d56e3, ef516f81-bd53-4f73-8841-8a2fe4c5800e, 9b222984-70ec-4a2d-a6df-1b1def3b9292, fb50f2a9-fb27-4ad0-81de-437097593790, 249cdfa7-ee34-4913-9a2e-d36be3874498",
       "subscriptionTier": "companion",
       "createdDate": "2026-11-25T08:40:45.849Z",
-      "lastUpdatedDate": "2026-12-02T22:59:11.490Z"
+      "lastUpdatedDate": "2026-12-04T02:14:38.286Z"
     },
     {
       "id": 12,
@@ -217,14 +217,14 @@
       "patientId": "PAT-DEV-066945",
       "role": "patient",
       "accountStatus": "ACTIVE",
-      "hasPet": 4,
-      "petCount": 4,
-      "petName": "Bruno, Nala41, Nala45, Simba60",
-      "petSpecies": "Dog, Cat, Cat, Cat",
-      "petId": "bfff0d30-0167-4e3d-a17b-8be1933c06d6, a5804e96-a7a3-4731-9bfe-8a218d6dae62, 359037d9-607a-49f5-a98d-eda781e89446",
+      "hasPet": 6,
+      "petCount": 6,
+      "petName": "Bruno, Nala41, Simba60, Baxter29, Nala45, Hazel35",
+      "petSpecies": "Dog, Cat, Cat, Dog, Cat, Cat",
+      "petId": "bfff0d30-0167-4e3d-a17b-8be1933c06d6, a5804e96-a7a3-4731-9bfe-8a218d6dae62, 6ec957bf-f893-4b5f-8fc4-6a7e312368ad, b9579e3a-adda-46ce-820a-604a62a46aa3, 359037d9-607a-49f5-a98d-eda781e89446",
       "subscriptionTier": "companion",
       "createdDate": "2026-11-25T08:40:58.009Z",
-      "lastUpdatedDate": "2026-12-02T23:49:59.208Z"
+      "lastUpdatedDate": "2026-12-04T03:03:54.124Z"
     },
     {
       "id": 13,
@@ -260,7 +260,7 @@
       "petId": null,
       "subscriptionTier": "free",
       "createdDate": "2026-11-26T06:35:23.753Z",
-      "lastUpdatedDate": "2026-12-02T22:59:18.234Z"
+      "lastUpdatedDate": "2026-12-04T02:14:45.168Z"
     },
     {
       "id": 15,
@@ -296,7 +296,7 @@
       "petId": "c2b82c18-9c36-4508-92bc-10fbccdcaaf0, c105a588-487d-46ed-840a-7a93e009f5f0, ee6c95c3-ce6e-4919-890c-f3195ccb8db0, a866ab32-9f28-4e1a-8f47-42b4dbd53639, 7e3ff80d-3c1f-4e27-825c-cd7cc91af6fb, 5ba3c969-f515-4a4e-9b50-49680969c162, 3c9a55ab-3cd2-481d-b835-233b6758eacc, 207ce7ac-dd90-4ebc-952a-c56dcf5238c4, 401a667b-eda7-426e-9037-d4ca4fb42a67, 1b2b641a-2f84-444e-91b2-4aadf8b25be5",
       "subscriptionTier": "companion",
       "createdDate": "2026-11-26T06:43:03.329Z",
-      "lastUpdatedDate": "2026-12-02T22:59:22.899Z"
+      "lastUpdatedDate": "2026-12-04T02:14:49.568Z"
     },
     {
       "id": 17,
@@ -314,7 +314,7 @@
       "petId": "23d8fc04-f2ac-43ad-9663-c88cb106b97a",
       "subscriptionTier": "free",
       "createdDate": "2026-11-26T15:21:05.486Z",
-      "lastUpdatedDate": "2026-12-02T22:59:25.133Z"
+      "lastUpdatedDate": "2026-12-04T02:14:51.951Z"
     },
     {
       "id": 18,
@@ -332,7 +332,7 @@
       "petId": null,
       "subscriptionTier": "free",
       "createdDate": "2026-11-26T15:37:30.240Z",
-      "lastUpdatedDate": "2026-12-02T22:59:27.391Z"
+      "lastUpdatedDate": "2026-12-04T02:14:54.164Z"
     },
     {
       "id": 19,
@@ -350,7 +350,7 @@
       "petId": "d1f51497-384a-4d00-951b-73bc608f274f",
       "subscriptionTier": "free",
       "createdDate": "2026-11-26T15:37:51.296Z",
-      "lastUpdatedDate": "2026-12-02T22:59:29.649Z"
+      "lastUpdatedDate": "2026-12-04T02:14:56.352Z"
     },
     {
       "id": 20,
@@ -368,7 +368,7 @@
       "petId": null,
       "subscriptionTier": "free",
       "createdDate": "2026-11-26T15:38:24.274Z",
-      "lastUpdatedDate": "2026-12-02T22:59:31.886Z"
+      "lastUpdatedDate": "2026-12-04T02:14:58.759Z"
     },
     {
       "id": 21,
@@ -386,7 +386,7 @@
       "petId": "0f9a00c9-1834-4ce3-9c66-7f697cb00c57",
       "subscriptionTier": "free",
       "createdDate": "2026-11-26T15:38:48.785Z",
-      "lastUpdatedDate": "2026-12-02T22:59:34.290Z"
+      "lastUpdatedDate": "2026-12-04T02:15:00.965Z"
     },
     {
       "id": 22,
@@ -404,7 +404,7 @@
       "petId": "d64b3cc3-b437-4736-a681-8bfd545398b3",
       "subscriptionTier": "free",
       "createdDate": "2026-11-26T15:39:20.489Z",
-      "lastUpdatedDate": "2026-12-02T22:59:36.588Z"
+      "lastUpdatedDate": "2026-12-04T02:15:03.144Z"
     },
     {
       "id": 23,
@@ -422,7 +422,7 @@
       "petId": "6765d107-6581-4a7d-ac87-5392a1cac5b9",
       "subscriptionTier": "companion",
       "createdDate": "2026-11-26T15:41:08.507Z",
-      "lastUpdatedDate": "2026-12-02T22:59:38.791Z"
+      "lastUpdatedDate": "2026-12-04T02:15:05.365Z"
     },
     {
       "id": 24,
@@ -440,7 +440,7 @@
       "petId": "68154e4a-0f1d-4c3c-9b26-205cc9220eb5, db0ed719-5ea6-4bbd-b06e-16f5b6512050",
       "subscriptionTier": "free",
       "createdDate": "2026-11-26T15:41:29.532Z",
-      "lastUpdatedDate": "2026-12-02T22:59:40.993Z"
+      "lastUpdatedDate": "2026-12-04T02:15:07.766Z"
     },
     {
       "id": 25,
@@ -458,7 +458,7 @@
       "petId": null,
       "subscriptionTier": "companion",
       "createdDate": "2026-11-26T15:42:17.310Z",
-      "lastUpdatedDate": "2026-12-02T22:59:43.291Z"
+      "lastUpdatedDate": "2026-12-04T02:15:10.037Z"
     },
     {
       "id": 26,
@@ -476,7 +476,7 @@
       "petId": "99383f43-1054-44dd-817f-caada184b94e",
       "subscriptionTier": "companion",
       "createdDate": "2026-11-26T15:42:44.741Z",
-      "lastUpdatedDate": "2026-12-02T22:59:45.601Z"
+      "lastUpdatedDate": "2026-12-04T02:15:12.264Z"
     },
     {
       "id": 27,
@@ -494,7 +494,7 @@
       "petId": "851c5f23-ad9b-49e4-aa31-9500ff53ba5b",
       "subscriptionTier": "free",
       "createdDate": "2026-11-26T15:43:32.114Z",
-      "lastUpdatedDate": "2026-12-02T22:59:48.191Z"
+      "lastUpdatedDate": "2026-12-04T02:15:14.548Z"
     },
     {
       "id": 28,
@@ -512,7 +512,7 @@
       "petId": null,
       "subscriptionTier": "free",
       "createdDate": "2026-11-26T15:45:35.348Z",
-      "lastUpdatedDate": "2026-12-02T22:59:50.388Z"
+      "lastUpdatedDate": "2026-12-04T02:15:16.766Z"
     },
     {
       "id": 29,
@@ -528,9 +528,9 @@
       "petName": "Baxter98",
       "petSpecies": "Dog",
       "petId": "40fe01f1-1a77-4a49-842f-819536ebbae6",
-      "subscriptionTier": "free",
+      "subscriptionTier": "companion",
       "createdDate": "2026-11-26T15:45:55.192Z",
-      "lastUpdatedDate": "2026-12-02T22:59:52.637Z"
+      "lastUpdatedDate": "2026-12-04T02:15:19.146Z"
     },
     {
       "id": 30,
@@ -548,7 +548,7 @@
       "petId": null,
       "subscriptionTier": "free",
       "createdDate": "2026-11-26T15:46:46.959Z",
-      "lastUpdatedDate": "2026-12-02T22:59:54.909Z"
+      "lastUpdatedDate": "2026-12-04T02:15:21.341Z"
     },
     {
       "id": 31,
@@ -566,7 +566,7 @@
       "petId": "65363d6c-3eff-4af1-8997-708b7c538542",
       "subscriptionTier": "companion",
       "createdDate": "2026-11-26T15:47:15.600Z",
-      "lastUpdatedDate": "2026-12-02T22:59:57.186Z"
+      "lastUpdatedDate": "2026-12-04T02:15:23.560Z"
     },
     {
       "id": 32,
@@ -584,7 +584,7 @@
       "petId": "9ee321a3-b511-437d-b2ca-39df58a1e511",
       "subscriptionTier": "free",
       "createdDate": "2026-11-26T15:48:07.458Z",
-      "lastUpdatedDate": "2026-12-02T22:59:59.494Z"
+      "lastUpdatedDate": "2026-12-04T02:15:25.948Z"
     },
     {
       "id": 33,
@@ -595,14 +595,14 @@
       "patientId": "PAT-DEV-224604",
       "role": "patient",
       "accountStatus": "ACTIVE",
-      "hasPet": 0,
-      "petCount": 0,
-      "petName": null,
-      "petSpecies": null,
-      "petId": null,
-      "subscriptionTier": "free",
+      "hasPet": 2,
+      "petCount": 2,
+      "petName": "pet 1, pet",
+      "petSpecies": "Bearded Dragon, Duck",
+      "petId": "5cd0a5f9-79b1-495c-a936-8b1d8dddc392, a185a3d4-7620-4688-8983-8e6b0bb3d5c3",
+      "subscriptionTier": "companion",
       "createdDate": "2026-11-26T15:50:18.101Z",
-      "lastUpdatedDate": "2026-12-02T23:00:01.812Z"
+      "lastUpdatedDate": "2026-12-04T02:15:28.241Z"
     },
     {
       "id": 34,
@@ -620,7 +620,7 @@
       "petId": "ab9a2974-8837-47cd-8dc3-017986ea90b5",
       "subscriptionTier": "companion",
       "createdDate": "2026-11-26T15:50:40.473Z",
-      "lastUpdatedDate": "2026-12-02T23:00:04.100Z"
+      "lastUpdatedDate": "2026-12-04T02:15:30.462Z"
     },
     {
       "id": 35,
@@ -638,7 +638,7 @@
       "petId": "cec80b17-1f58-4021-a33e-4bdf6a1187a9",
       "subscriptionTier": "companion",
       "createdDate": "2026-11-26T15:51:13.645Z",
-      "lastUpdatedDate": "2026-12-02T23:00:06.443Z"
+      "lastUpdatedDate": "2026-12-04T02:15:32.666Z"
     },
     {
       "id": 36,
@@ -656,7 +656,7 @@
       "petId": "0acca0c1-ea64-4b5d-afa8-d081c87f83f2",
       "subscriptionTier": "free",
       "createdDate": "2026-11-26T15:51:37.139Z",
-      "lastUpdatedDate": "2026-12-02T23:00:08.891Z"
+      "lastUpdatedDate": "2026-12-04T02:15:35.041Z"
     },
     {
       "id": 37,
@@ -674,7 +674,7 @@
       "petId": "b5ed8e54-b3f8-4a37-ade6-50fc4db5cd49",
       "subscriptionTier": "free",
       "createdDate": "2026-11-26T15:52:26.992Z",
-      "lastUpdatedDate": "2026-12-02T23:00:11.190Z"
+      "lastUpdatedDate": "2026-12-04T02:15:37.362Z"
     },
     {
       "id": 38,
@@ -692,7 +692,7 @@
       "petId": null,
       "subscriptionTier": "companion",
       "createdDate": "2026-11-26T15:53:54.901Z",
-      "lastUpdatedDate": "2026-12-02T23:00:13.532Z"
+      "lastUpdatedDate": "2026-12-04T02:15:39.561Z"
     },
     {
       "id": 39,
@@ -710,7 +710,7 @@
       "petId": "b2d3e9bd-1cee-49e3-bd46-2444eb7696a6",
       "subscriptionTier": "free",
       "createdDate": "2026-11-26T15:54:14.843Z",
-      "lastUpdatedDate": "2026-12-02T23:00:15.795Z"
+      "lastUpdatedDate": "2026-12-04T02:15:41.847Z"
     },
     {
       "id": 40,
@@ -728,7 +728,7 @@
       "petId": null,
       "subscriptionTier": "free",
       "createdDate": "2026-11-26T15:54:49.240Z",
-      "lastUpdatedDate": "2026-12-02T23:00:18.139Z"
+      "lastUpdatedDate": "2026-12-04T02:15:44.065Z"
     },
     {
       "id": 41,
@@ -746,7 +746,7 @@
       "petId": "0e07bcb0-47de-4ac2-8d82-e8d9b790b4e2",
       "subscriptionTier": "free",
       "createdDate": "2026-11-26T15:55:12.960Z",
-      "lastUpdatedDate": "2026-12-02T23:00:20.533Z"
+      "lastUpdatedDate": "2026-12-04T02:15:46.447Z"
     },
     {
       "id": 42,
@@ -764,7 +764,7 @@
       "petId": "13906697-610d-4536-aa5f-9b9b5d8fb6dc",
       "subscriptionTier": "free",
       "createdDate": "2026-11-26T15:55:45.853Z",
-      "lastUpdatedDate": "2026-12-02T23:00:22.793Z"
+      "lastUpdatedDate": "2026-12-04T02:15:48.746Z"
     },
     {
       "id": 43,
@@ -782,7 +782,7 @@
       "petId": null,
       "subscriptionTier": "free",
       "createdDate": "2026-11-26T16:03:40.141Z",
-      "lastUpdatedDate": "2026-12-02T23:00:25.028Z"
+      "lastUpdatedDate": "2026-12-04T02:15:50.960Z"
     },
     {
       "id": 44,
@@ -800,7 +800,7 @@
       "petId": "8b3a7906-cdbf-4e62-b1c3-944d1acdec2e",
       "subscriptionTier": "free",
       "createdDate": "2026-11-26T16:04:02.668Z",
-      "lastUpdatedDate": "2026-12-02T23:00:27.302Z"
+      "lastUpdatedDate": "2026-12-04T02:15:53.242Z"
     },
     {
       "id": 45,
@@ -818,7 +818,7 @@
       "petId": null,
       "subscriptionTier": "free",
       "createdDate": "2026-11-26T16:07:51.839Z",
-      "lastUpdatedDate": "2026-12-02T23:00:29.629Z"
+      "lastUpdatedDate": "2026-12-04T02:15:55.750Z"
     },
     {
       "id": 46,
@@ -836,7 +836,7 @@
       "petId": "083f53be-bb1e-4f85-b6ad-62e797cdf981",
       "subscriptionTier": "free",
       "createdDate": "2026-11-26T16:08:14.257Z",
-      "lastUpdatedDate": "2026-12-02T23:00:31.891Z"
+      "lastUpdatedDate": "2026-12-04T02:15:57.963Z"
     },
     {
       "id": 47,
@@ -854,7 +854,7 @@
       "petId": null,
       "subscriptionTier": "free",
       "createdDate": "2026-11-26T16:08:48.990Z",
-      "lastUpdatedDate": "2026-12-02T23:00:34.139Z"
+      "lastUpdatedDate": "2026-12-04T02:16:00.281Z"
     },
     {
       "id": 48,
@@ -872,7 +872,7 @@
       "petId": "864eb774-7964-43e9-94d3-307f9fa60339",
       "subscriptionTier": "free",
       "createdDate": "2026-11-26T16:09:12.780Z",
-      "lastUpdatedDate": "2026-12-02T23:00:36.495Z"
+      "lastUpdatedDate": "2026-12-04T02:16:02.549Z"
     },
     {
       "id": 49,
@@ -887,10 +887,10 @@
       "petCount": 10,
       "petName": "Cooper19, Willow73, Thumper53, Sunny30, Waffles41, Noodle31, Terra24, Willow86, Ember61, Quill76",
       "petSpecies": "Dog, Cat, Rabbit, Parrot (large), Guinea Pig, Ferret, Turtle / Tortoise, Horse, Bearded Dragon, Hedgehog",
-      "petId": "e4ba3e51-07b3-457d-a815-f91111e05380",
+      "petId": "e4ba3e51-07b3-457d-a815-f91111e05380, e60a6205-216e-483d-bbf9-430a560d6c93, 05506d70-3402-4916-ab12-f595ee6bdf36, 372f42d3-5a95-4658-bfa0-49d944df3ad9, 82b606cf-4d46-4241-97eb-09f8257d59ac, e3b33d1a-2498-4648-b8c5-648b254e78dd, cd437030-a370-46be-a0ad-cf4f14c86e20, 08d3b8df-f7c2-43df-9e88-229fa24b925f, 5ee05c3e-c834-4a25-a585-91d2ff9e0b94, f29f2c30-7fb4-48ec-867a-dd2a20606fca",
       "subscriptionTier": "companion",
       "createdDate": "2026-11-26T16:09:46.629Z",
-      "lastUpdatedDate": "2026-12-02T23:03:45.716Z"
+      "lastUpdatedDate": "2026-12-04T02:16:04.961Z"
     },
     {
       "id": 50,
@@ -908,7 +908,7 @@
       "petId": null,
       "subscriptionTier": "free",
       "createdDate": "2026-12-01T16:21:50.221Z",
-      "lastUpdatedDate": "2026-12-02T23:00:41.092Z"
+      "lastUpdatedDate": "2026-12-04T02:16:07.234Z"
     },
     {
       "id": 51,
@@ -919,14 +919,14 @@
       "patientId": "PAT-DEV-214081",
       "role": "patient",
       "accountStatus": "ACTIVE",
-      "hasPet": 1,
-      "petCount": 1,
-      "petName": "jasper34",
-      "petSpecies": "Dog",
+      "hasPet": 10,
+      "petCount": 10,
+      "petName": "jasper34, Willow59, Hazel64, Rio47, Nutmeg23, Bandit31, Franklin74, Apollo93, Ember86, Bramble17",
+      "petSpecies": "Dog, Cat, Rabbit, Parrot (large), Guinea Pig, Ferret, Turtle / Tortoise, Horse, Bearded Dragon, Hedgehog",
       "petId": "3dba6e08-a5c9-47b3-8cdc-264f5cd000fa",
-      "subscriptionTier": "free",
+      "subscriptionTier": "companion",
       "createdDate": "2026-12-01T16:23:30.153Z",
-      "lastUpdatedDate": "2026-12-02T23:00:43.396Z"
+      "lastUpdatedDate": "2026-12-04T02:19:26.419Z"
     },
     {
       "id": 52,
@@ -944,7 +944,7 @@
       "petId": "ec391cb5-a0d6-49b3-aa25-59e24313d83a",
       "subscriptionTier": "free",
       "createdDate": "2026-12-01T16:24:42.240Z",
-      "lastUpdatedDate": "2026-12-02T23:00:45.732Z"
+      "lastUpdatedDate": "2026-12-04T02:16:11.760Z"
     },
     {
       "id": 53,
@@ -962,7 +962,7 @@
       "petId": "2a561e75-e03d-47fa-b9cc-eec4733063c2",
       "subscriptionTier": "free",
       "createdDate": "2026-12-01T16:25:14.002Z",
-      "lastUpdatedDate": "2026-12-02T23:00:48.190Z"
+      "lastUpdatedDate": "2026-12-04T02:16:14.054Z"
     },
     {
       "id": 54,
@@ -980,7 +980,7 @@
       "petId": "3891075c-2cb5-4bd7-b130-f725bcc111fa",
       "subscriptionTier": "free",
       "createdDate": "2026-12-01T16:25:44.359Z",
-      "lastUpdatedDate": "2026-12-02T23:00:50.393Z"
+      "lastUpdatedDate": "2026-12-04T02:16:16.365Z"
     },
     {
       "id": 55,
@@ -998,7 +998,7 @@
       "petId": null,
       "subscriptionTier": "free",
       "createdDate": "2026-12-02T23:32:19.593Z",
-      "lastUpdatedDate": "2026-12-02T23:32:23.598Z"
+      "lastUpdatedDate": "2026-12-04T02:16:18.561Z"
     },
     {
       "id": 56,
@@ -1016,7 +1016,7 @@
       "petId": null,
       "subscriptionTier": "free",
       "createdDate": "2026-12-02T23:32:48.776Z",
-      "lastUpdatedDate": "2026-12-02T23:32:52.328Z"
+      "lastUpdatedDate": "2026-12-04T02:16:20.740Z"
     },
     {
       "id": 57,
@@ -1034,7 +1034,7 @@
       "petId": null,
       "subscriptionTier": "free",
       "createdDate": "2026-12-02T23:33:16.977Z",
-      "lastUpdatedDate": "2026-12-02T23:33:20.345Z"
+      "lastUpdatedDate": "2026-12-04T02:16:23.767Z"
     },
     {
       "id": 58,
@@ -1049,10 +1049,10 @@
       "petCount": 1,
       "petName": "Milo34",
       "petSpecies": "Dog",
-      "petId": null,
+      "petId": "a9f219be-341e-4784-830c-3bd0a5e34c7b",
       "subscriptionTier": "free",
       "createdDate": "2026-12-02T23:33:44.847Z",
-      "lastUpdatedDate": "2026-12-02T23:34:02.874Z"
+      "lastUpdatedDate": "2026-12-04T02:16:26.465Z"
     },
     {
       "id": 59,
@@ -1067,10 +1067,10 @@
       "petCount": 1,
       "petName": "Baxter95",
       "petSpecies": "Dog",
-      "petId": null,
+      "petId": "c202fd62-d0b3-4dc0-9002-c6942c217fe7",
       "subscriptionTier": "free",
       "createdDate": "2026-12-02T23:34:22.971Z",
-      "lastUpdatedDate": "2026-12-02T23:34:40.797Z"
+      "lastUpdatedDate": "2026-12-04T02:16:28.744Z"
     },
     {
       "id": 60,
@@ -1085,10 +1085,10 @@
       "petCount": 1,
       "petName": "Finn74",
       "petSpecies": "Dog",
-      "petId": null,
+      "petId": "fc4842af-4d82-49d1-82c2-bb1aebef2632",
       "subscriptionTier": "free",
       "createdDate": "2026-12-02T23:35:01.689Z",
-      "lastUpdatedDate": "2026-12-02T23:35:19.830Z"
+      "lastUpdatedDate": "2026-12-04T02:16:31.137Z"
     },
     {
       "id": 61,
@@ -1106,7 +1106,7 @@
       "petId": null,
       "subscriptionTier": "free",
       "createdDate": "2026-12-02T23:35:39.853Z",
-      "lastUpdatedDate": "2026-12-02T23:35:43.260Z"
+      "lastUpdatedDate": "2026-12-04T02:16:33.348Z"
     },
     {
       "id": 62,
@@ -1124,7 +1124,7 @@
       "petId": null,
       "subscriptionTier": "free",
       "createdDate": "2026-12-02T23:36:12.460Z",
-      "lastUpdatedDate": "2026-12-02T23:36:15.939Z"
+      "lastUpdatedDate": "2026-12-04T02:16:35.662Z"
     },
     {
       "id": 63,
@@ -1142,7 +1142,7 @@
       "petId": null,
       "subscriptionTier": "free",
       "createdDate": "2026-12-02T23:36:43.282Z",
-      "lastUpdatedDate": "2026-12-02T23:36:46.646Z"
+      "lastUpdatedDate": "2026-12-04T02:16:37.964Z"
     },
     {
       "id": 64,
@@ -1157,10 +1157,10 @@
       "petCount": 1,
       "petName": "Atlas32",
       "petSpecies": "Dog",
-      "petId": null,
+      "petId": "c1896e84-5e8f-4a31-adfa-4190096a2d98",
       "subscriptionTier": "free",
       "createdDate": "2026-12-02T23:37:13.626Z",
-      "lastUpdatedDate": "2026-12-02T23:37:31.064Z"
+      "lastUpdatedDate": "2026-12-04T02:16:40.165Z"
     },
     {
       "id": 65,
@@ -1175,10 +1175,10 @@
       "petCount": 1,
       "petName": "Cooper18",
       "petSpecies": "Dog",
-      "petId": null,
+      "petId": "75e4854d-b93c-469d-b1b1-8eea726e7ac3",
       "subscriptionTier": "free",
       "createdDate": "2026-12-02T23:37:52.548Z",
-      "lastUpdatedDate": "2026-12-02T23:38:09.010Z"
+      "lastUpdatedDate": "2026-12-04T02:16:42.433Z"
     },
     {
       "id": 66,
@@ -1193,10 +1193,10 @@
       "petCount": 1,
       "petName": "Koda95",
       "petSpecies": "Dog",
-      "petId": null,
+      "petId": "c58d70ad-b99e-446b-be25-7058fe9b076b",
       "subscriptionTier": "free",
       "createdDate": "2026-12-02T23:38:30.081Z",
-      "lastUpdatedDate": "2026-12-02T23:38:46.172Z"
+      "lastUpdatedDate": "2026-12-04T02:16:44.770Z"
     },
     {
       "id": 67,
@@ -1211,10 +1211,10 @@
       "petCount": 1,
       "petName": "Cooper21",
       "petSpecies": "Dog",
-      "petId": null,
+      "petId": "f52b66bf-0944-4626-8e32-fe8a81e10b20",
       "subscriptionTier": "free",
       "createdDate": "2026-12-02T23:39:06.897Z",
-      "lastUpdatedDate": "2026-12-02T23:39:23.368Z"
+      "lastUpdatedDate": "2026-12-04T02:16:47.135Z"
     },
     {
       "id": 68,
@@ -1229,10 +1229,10 @@
       "petCount": 1,
       "petName": "Atlas90",
       "petSpecies": "Dog",
-      "petId": null,
+      "petId": "4b122710-4176-467e-ae39-4ee8bff7395b",
       "subscriptionTier": "free",
       "createdDate": "2026-12-02T23:39:38.132Z",
-      "lastUpdatedDate": "2026-12-02T23:39:54.351Z"
+      "lastUpdatedDate": "2026-12-04T02:16:49.343Z"
     },
     {
       "id": 69,
@@ -1247,10 +1247,10 @@
       "petCount": 1,
       "petName": "Koda62",
       "petSpecies": "Dog",
-      "petId": null,
+      "petId": "a67c87bc-b356-4c55-a0cc-36f9ebf51158",
       "subscriptionTier": "free",
       "createdDate": "2026-12-02T23:40:09.133Z",
-      "lastUpdatedDate": "2026-12-02T23:40:25.686Z"
+      "lastUpdatedDate": "2026-12-04T02:16:51.569Z"
     },
     {
       "id": 70,
@@ -1286,7 +1286,7 @@
       "petId": null,
       "subscriptionTier": "free",
       "createdDate": "2026-12-02T23:57:22.715Z",
-      "lastUpdatedDate": "2026-12-02T23:57:26.035Z"
+      "lastUpdatedDate": "2026-12-04T02:16:56.038Z"
     },
     {
       "id": 72,
@@ -1304,7 +1304,7 @@
       "petId": null,
       "subscriptionTier": "free",
       "createdDate": "2026-12-02T23:58:00.753Z",
-      "lastUpdatedDate": "2026-12-02T23:58:04.167Z"
+      "lastUpdatedDate": "2026-12-04T02:16:58.540Z"
     },
     {
       "id": 73,
@@ -1322,7 +1322,349 @@
       "petId": null,
       "subscriptionTier": "free",
       "createdDate": "2026-12-02T23:58:39.060Z",
-      "lastUpdatedDate": "2026-12-02T23:58:42.589Z"
+      "lastUpdatedDate": "2026-12-04T02:17:00.765Z"
+    },
+    {
+      "id": 74,
+      "testKey": "login-patient",
+      "firstName": "Julian",
+      "lastName": "Sinclair",
+      "email": "zosalus+test103@gmail.com",
+      "patientId": "PAT-DEV-426107",
+      "role": "patient",
+      "accountStatus": "ACTIVE",
+      "hasPet": 0,
+      "petCount": 0,
+      "petName": null,
+      "petSpecies": null,
+      "petId": null,
+      "subscriptionTier": "free",
+      "createdDate": "2026-12-04T02:47:02.567Z",
+      "lastUpdatedDate": "2026-12-04T02:47:06.107Z"
+    },
+    {
+      "id": 75,
+      "testKey": "login-patient",
+      "firstName": "Julian",
+      "lastName": "Mercer",
+      "email": "zosalus+test104@gmail.com",
+      "patientId": "PAT-DEV-454029",
+      "role": "patient",
+      "accountStatus": "ACTIVE",
+      "hasPet": 0,
+      "petCount": 0,
+      "petName": null,
+      "petSpecies": null,
+      "petId": null,
+      "subscriptionTier": "free",
+      "createdDate": "2026-12-04T02:47:30.583Z",
+      "lastUpdatedDate": "2026-12-04T02:47:34.029Z"
+    },
+    {
+      "id": 76,
+      "testKey": "login-patient",
+      "firstName": "Owen",
+      "lastName": "Sullivan",
+      "email": "zosalus+test105@gmail.com",
+      "patientId": "PAT-DEV-480561",
+      "role": "patient",
+      "accountStatus": "ACTIVE",
+      "hasPet": 0,
+      "petCount": 0,
+      "petName": null,
+      "petSpecies": null,
+      "petId": null,
+      "subscriptionTier": "free",
+      "createdDate": "2026-12-04T02:47:57.133Z",
+      "lastUpdatedDate": "2026-12-04T02:48:00.561Z"
+    },
+    {
+      "id": 77,
+      "testKey": "login-patient",
+      "firstName": "Sophia",
+      "lastName": "Calloway",
+      "email": "zosalus+test106@gmail.com",
+      "patientId": "PAT-DEV-507411",
+      "role": "patient",
+      "accountStatus": "ACTIVE",
+      "hasPet": 1,
+      "petCount": 1,
+      "petName": "Milo79",
+      "petSpecies": "Dog",
+      "petId": null,
+      "subscriptionTier": "free",
+      "createdDate": "2026-12-04T02:48:23.889Z",
+      "lastUpdatedDate": "2026-12-04T02:48:41.623Z"
+    },
+    {
+      "id": 78,
+      "testKey": "login-patient",
+      "firstName": "Aria",
+      "lastName": "Aldridge",
+      "email": "zosalus+test107@gmail.com",
+      "patientId": "PAT-DEV-543806",
+      "role": "patient",
+      "accountStatus": "ACTIVE",
+      "hasPet": 1,
+      "petCount": 1,
+      "petName": "Baxter67",
+      "petSpecies": "Dog",
+      "petId": null,
+      "subscriptionTier": "free",
+      "createdDate": "2026-12-04T02:48:59.983Z",
+      "lastUpdatedDate": "2026-12-04T02:49:17.765Z"
+    },
+    {
+      "id": 79,
+      "testKey": "login-patient",
+      "firstName": "Maya",
+      "lastName": "Hawthorne",
+      "email": "zosalus+test108@gmail.com",
+      "patientId": "PAT-DEV-579621",
+      "role": "patient",
+      "accountStatus": "ACTIVE",
+      "hasPet": 1,
+      "petCount": 1,
+      "petName": "Ollie12",
+      "petSpecies": "Dog",
+      "petId": null,
+      "subscriptionTier": "free",
+      "createdDate": "2026-12-04T02:49:36.017Z",
+      "lastUpdatedDate": "2026-12-04T02:49:53.810Z"
+    },
+    {
+      "id": 80,
+      "testKey": "login-patient",
+      "firstName": "Aria",
+      "lastName": "Prescott",
+      "email": "zosalus+test109@gmail.com",
+      "patientId": "PAT-DEV-615522",
+      "role": "patient",
+      "accountStatus": "ACTIVE",
+      "hasPet": 0,
+      "petCount": 0,
+      "petName": null,
+      "petSpecies": null,
+      "petId": null,
+      "subscriptionTier": "free",
+      "createdDate": "2026-12-04T02:50:12.134Z",
+      "lastUpdatedDate": "2026-12-04T02:50:15.522Z"
+    },
+    {
+      "id": 81,
+      "testKey": "login-patient",
+      "firstName": "Ethan",
+      "lastName": "Sullivan",
+      "email": "zosalus+test110@gmail.com",
+      "patientId": "PAT-DEV-645731",
+      "role": "patient",
+      "accountStatus": "ACTIVE",
+      "hasPet": 0,
+      "petCount": 0,
+      "petName": null,
+      "petSpecies": null,
+      "petId": null,
+      "subscriptionTier": "free",
+      "createdDate": "2026-12-04T02:50:42.091Z",
+      "lastUpdatedDate": "2026-12-04T02:50:45.731Z"
+    },
+    {
+      "id": 82,
+      "testKey": "login-patient",
+      "firstName": "Lucas",
+      "lastName": "Prescott",
+      "email": "zosalus+test111@gmail.com",
+      "patientId": "PAT-DEV-676032",
+      "role": "patient",
+      "accountStatus": "ACTIVE",
+      "hasPet": 0,
+      "petCount": 0,
+      "petName": null,
+      "petSpecies": null,
+      "petId": null,
+      "subscriptionTier": "free",
+      "createdDate": "2026-12-04T02:51:12.413Z",
+      "lastUpdatedDate": "2026-12-04T02:51:16.032Z"
+    },
+    {
+      "id": 83,
+      "testKey": "login-patient",
+      "firstName": "Harper",
+      "lastName": "Kensington",
+      "email": "zosalus+test112@gmail.com",
+      "patientId": "PAT-DEV-704879",
+      "role": "patient",
+      "accountStatus": "ACTIVE",
+      "hasPet": 1,
+      "petCount": 1,
+      "petName": "Milo12",
+      "petSpecies": "Dog",
+      "petId": null,
+      "subscriptionTier": "free",
+      "createdDate": "2026-12-04T02:51:41.422Z",
+      "lastUpdatedDate": "2026-12-04T02:51:57.413Z"
+    },
+    {
+      "id": 84,
+      "testKey": "login-patient",
+      "firstName": "Julian",
+      "lastName": "Bennett",
+      "email": "zosalus+test113@gmail.com",
+      "patientId": "PAT-DEV-740228",
+      "role": "patient",
+      "accountStatus": "ACTIVE",
+      "hasPet": 1,
+      "petCount": 1,
+      "petName": "Cooper38",
+      "petSpecies": "Dog",
+      "petId": null,
+      "subscriptionTier": "free",
+      "createdDate": "2026-12-04T02:52:16.824Z",
+      "lastUpdatedDate": "2026-12-04T02:52:33.375Z"
+    },
+    {
+      "id": 85,
+      "testKey": "login-patient",
+      "firstName": "Clara",
+      "lastName": "Sinclair",
+      "email": "zosalus+test114@gmail.com",
+      "patientId": "PAT-DEV-776238",
+      "role": "patient",
+      "accountStatus": "ACTIVE",
+      "hasPet": 1,
+      "petCount": 1,
+      "petName": "Ollie52",
+      "petSpecies": "Dog",
+      "petId": null,
+      "subscriptionTier": "free",
+      "createdDate": "2026-12-04T02:52:52.761Z",
+      "lastUpdatedDate": "2026-12-04T02:53:10.425Z"
+    },
+    {
+      "id": 86,
+      "testKey": "login-patient",
+      "firstName": "Julian",
+      "lastName": "Whitaker",
+      "email": "zosalus+test115@gmail.com",
+      "patientId": "PAT-DEV-813122",
+      "role": "patient",
+      "accountStatus": "ACTIVE",
+      "hasPet": 1,
+      "petCount": 1,
+      "petName": "Milo41",
+      "petSpecies": "Dog",
+      "petId": null,
+      "subscriptionTier": "free",
+      "createdDate": "2026-12-04T02:53:29.612Z",
+      "lastUpdatedDate": "2026-12-04T02:53:45.699Z"
+    },
+    {
+      "id": 87,
+      "testKey": "login-patient",
+      "firstName": "Lucas",
+      "lastName": "Kensington",
+      "email": "zosalus+test116@gmail.com",
+      "patientId": "PAT-DEV-842465",
+      "role": "patient",
+      "accountStatus": "ACTIVE",
+      "hasPet": 1,
+      "petCount": 1,
+      "petName": "Finn16",
+      "petSpecies": "Dog",
+      "petId": null,
+      "subscriptionTier": "free",
+      "createdDate": "2026-12-04T02:53:58.923Z",
+      "lastUpdatedDate": "2026-12-04T02:54:15.552Z"
+    },
+    {
+      "id": 88,
+      "testKey": "login-patient",
+      "firstName": "Noah",
+      "lastName": "Bennett",
+      "email": "zosalus+test117@gmail.com",
+      "patientId": "PAT-DEV-872499",
+      "role": "patient",
+      "accountStatus": "ACTIVE",
+      "hasPet": 1,
+      "petCount": 1,
+      "petName": "Cooper10",
+      "petSpecies": "Dog",
+      "petId": null,
+      "subscriptionTier": "free",
+      "createdDate": "2026-12-04T02:54:28.856Z",
+      "lastUpdatedDate": "2026-12-04T02:54:44.995Z"
+    },
+    {
+      "id": 89,
+      "testKey": "login-patient",
+      "firstName": "Eleanor",
+      "lastName": "Vance",
+      "email": "zosalus+test118@gmail.com",
+      "patientId": "PAT-DEV-949610",
+      "role": "patient",
+      "accountStatus": "ACTIVE",
+      "hasPet": 0,
+      "petCount": 0,
+      "petName": null,
+      "petSpecies": null,
+      "petId": null,
+      "subscriptionTier": "free",
+      "createdDate": "2026-12-04T03:12:26.360Z",
+      "lastUpdatedDate": "2026-12-04T03:12:29.610Z"
+    },
+    {
+      "id": 90,
+      "testKey": "login-patient",
+      "firstName": "Eleanor",
+      "lastName": "Vance",
+      "email": "zosalus+test119@gmail.com",
+      "patientId": "PAT-DEV-954300",
+      "role": "patient",
+      "accountStatus": "ACTIVE",
+      "hasPet": 0,
+      "petCount": 0,
+      "petName": null,
+      "petSpecies": null,
+      "petId": null,
+      "subscriptionTier": "free",
+      "createdDate": "2026-12-04T03:12:30.750Z",
+      "lastUpdatedDate": "2026-12-04T03:12:34.300Z"
+    },
+    {
+      "id": 91,
+      "testKey": "login-patient",
+      "firstName": "Eleanor",
+      "lastName": "Vance",
+      "email": "zosalus+test120@gmail.com",
+      "patientId": "PAT-DEV-991002",
+      "role": "patient",
+      "accountStatus": "ACTIVE",
+      "hasPet": 0,
+      "petCount": 0,
+      "petName": null,
+      "petSpecies": null,
+      "petId": null,
+      "subscriptionTier": "free",
+      "createdDate": "2026-12-04T03:13:07.533Z",
+      "lastUpdatedDate": "2026-12-04T03:13:11.002Z"
+    },
+    {
+      "id": 92,
+      "testKey": "login-patient",
+      "firstName": "Eleanor",
+      "lastName": "Vance",
+      "email": "zosalus+test121@gmail.com",
+      "patientId": "PAT-DEV-027514",
+      "role": "patient",
+      "accountStatus": "ACTIVE",
+      "hasPet": 0,
+      "petCount": 0,
+      "petName": null,
+      "petSpecies": null,
+      "petId": null,
+      "subscriptionTier": "free",
+      "createdDate": "2026-12-04T03:13:43.962Z",
+      "lastUpdatedDate": "2026-12-04T03:13:47.514Z"
     }
   ]
 }
