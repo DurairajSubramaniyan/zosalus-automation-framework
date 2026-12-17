@@ -1,10 +1,7 @@
 pipeline {
     agent any
 
-    // Run automatically every morning at 7:00 AM local time
-    triggers {
-        cron('0 7 * * *')
-    }
+    // Daily cron schedule stopped — trigger manually when needed
 
     parameters {
         choice(
@@ -17,6 +14,7 @@ pipeline {
                 'petCreation.feature',
                 'addingPets.feature',
                 'petDetailsEdit.feature',
+                'dropdownCombinations.feature',
                 'freePlan.feature',
                 'companionSubscription.feature',
                 'secondPetAfterSubscription.feature',
